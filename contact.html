@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" data-page="contact">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · ZARI ATELIER</title>
+<meta name="claude:search" content="The contact page of ZARI ATELIER, a menswear label. Visitors fill in a short form with their name, email, topic and message, or find the studio email and Instagram. Dark espresso page with gold details.">
+<meta name="description" content="Contact ZARI ATELIER for general enquiries, press and collaborations.">
+<meta name="theme-color" content="#0b0806">
+<!-- Keeps search engines away while details are placeholders. Delete this line at real launch. -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Contact · ZARI ATELIER">
+<meta property="og:description" content="Contact ZARI ATELIER for general enquiries, press and collaborations.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Jost:wght@300;400;500&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
+
+<script>
+/* Motion flags, set before first paint. A failsafe drops them if the main script never runs. */
+(function () {
+  var h = document.documentElement, reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, s = null;
+  h.classList.add("js");
+  if (!reduce) h.classList.add("motion");
+  try { s = sessionStorage; } catch (e) {}
+  if (!reduce && s) {
+    if (h.dataset.page === "home" && !s.getItem("zari-nav")) h.classList.add("show-loader");
+    else if (s.getItem("zari-nav")) h.classList.add("is-entering");
+  }
+  setTimeout(function () { if (!window.__zari) h.classList.remove("motion", "show-loader", "is-entering"); }, 4000);
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="rules" aria-hidden="true"><span></span><span></span></div>
+
+<header class="header" data-header>
+  <div class="header__left">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-menu-btn><span></span><span></span></button>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="polo.html">The Polo</a>
+      <a href="atelier.html">Atelier</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </div>
+  <a class="wordmark" href="index.html" aria-label="ZARI ATELIER, home"><b>ZARI</b><small>Atelier</small></a>
+  <div class="header__right"><a class="header__cta" href="polo.html#interest">Register interest</a></div>
+</header>
+
+<div class="menu" id="menu" data-menu aria-hidden="true">
+  <nav aria-label="Menu">
+    <ul class="menu__list">
+      <li><a href="index.html" data-menu-link="0"><small>I</small>Home</a></li>
+      <li><a href="polo.html" data-menu-link="1"><small>II</small>The Polo</a></li>
+      <li><a href="atelier.html" data-menu-link="2"><small>III</small>Atelier</a></li>
+      <li><a href="contact.html" data-menu-link="3" aria-current="page"><small>IV</small>Contact</a></li>
+    </ul>
+  </nav>
+  <figure class="menu__media" aria-hidden="true">
+    <img class="is-cover" src="assets/img/portrait-1400.webp" alt="" width="1400" height="2100" loading="lazy" decoding="async" data-menu-img="0"><img class="is-float" src="assets/img/cut-front-1400.webp" alt="" width="1400" height="2100" loading="lazy" decoding="async" data-menu-img="1"><img class="is-cover" src="assets/img/corridor-1400.webp" alt="" width="1400" height="2100" loading="lazy" decoding="async" data-menu-img="2"><img class="is-cover" src="assets/img/buttons-1400.webp" alt="" width="1400" height="2100" loading="lazy" decoding="async" data-menu-img="3">
+  </figure>
+  <div class="menu__foot">
+    <span class="label">The tradition stitched into the unexpected.</span>
+    <a class="label" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div>
+
+<main id="main">
+  <header class="page-head wrap">
+    <p class="label">Contact</p>
+    <h1 class="h-caps h-caps--xl" data-split>Write to<br>the atelier.</h1>
+    <p class="lede" data-reveal>Questions about the polo, press or a collaboration. We read every message.</p>
+  </header>
+  <section class="band contact">
+    <div class="contact__grid wrap">
+      <div class="contact__form" data-form-wrap data-reveal>
+        <form class="form" data-form="contact">
+          <div class="form__row">
+            <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name" required><span class="err"></span></div>
+            <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" required><span class="err"></span></div>
+          </div>
+          <div class="field"><label for="c-topic">Topic</label>
+            <select id="c-topic" name="topic"><option>General</option><option>The polo</option><option>Press</option><option>Collaboration</option></select><span class="err"></span></div>
+          <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message" rows="5" required></textarea><span class="err"></span></div>
+          <p class="form-msg" role="status" aria-live="polite"></p>
+          <div><button class="btn" type="submit">Send message <svg class="arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4" fill="none" stroke="currentColor"/></svg></button></div>
+        </form>
+        <div data-form-done hidden tabindex="-1">
+          <h2 class="h-caps">Thank you.</h2>
+          <p class="body" style="margin-top:20px">Your message is with us. We usually reply within a few days.</p>
+        </div>
+      </div>
+      <aside class="contact__aside" data-reveal="stagger">
+        <div><p class="label label--gold">Email</p><p><a href="mailto:zariatelierofficial@gmail.com">zariatelierofficial@gmail.com</a></p></div>
+        <div><p class="label label--gold">Instagram</p><p><a href="https://www.instagram.com/" target="_blank" rel="noopener">@zariatelier</a></p></div>
+        <div><p class="label label--gold">Studio</p><p>India · By appointment</p></div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="stay-close">
+  <div class="footer__bg" aria-hidden="true"><img src="assets/img/atmosphere-700.webp" alt="" width="700" height="1050" loading="lazy" decoding="async"></div>
+  <div class="footer__top wrap">
+    <div class="news" data-form-wrap>
+      <h2 class="h-caps" data-split>Stay close.</h2>
+      <p>New pieces, first.</p>
+      <form data-form="newsletter" data-ok="Thank you. You're on the list.">
+        <label class="sr-only" for="news-email">Email address</label>
+        <div class="field-row">
+          <input id="news-email" name="email" type="email" placeholder="Your email" autocomplete="email" required>
+          <button type="submit" aria-label="Subscribe"><svg class="arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4" fill="none" stroke="currentColor"/></svg></button>
+        </div>
+        <p class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="footer__mark" data-reveal>
+      <a class="wordmark wordmark--lg" href="index.html" aria-label="ZARI ATELIER, home"><b>ZARI</b><small>Atelier</small></a>
+      <nav class="footer__nav label" aria-label="Footer"><a href="polo.html">The Polo</a><span aria-hidden="true">|</span><a href="atelier.html">Atelier</a><span aria-hidden="true">|</span><a href="contact.html">Contact</a><span aria-hidden="true">|</span><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></nav>
+    </div>
+  </div>
+  <div class="footer__base wrap">
+    <span class="label">© 2026 ZARI ATELIER. All rights reserved.</span>
+    <span class="label preview-note">Preview build · product details are placeholders</span>
+  </div>
+</footer>
+
+<div class="rail" aria-hidden="true"><span class="rail__num">01</span><div class="rail__track"><div class="rail__fill"></div></div><span class="rail__total">01</span></div>
+<div class="curtain" aria-hidden="true"><canvas class="curtain__art"></canvas><span class="curtain__thread"></span><span class="wordmark"><b>ZARI</b><small>Atelier</small></span></div>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/SplitText.min.js" defer></script>
+<script src="js/site.js" defer></script>
+<script type="module" src="js/form-restore.js"></script>
+</body>
+</html>

@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en" data-page="atelier">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier · ZARI ATELIER</title>
+<meta name="claude:search" content="The about page of ZARI ATELIER, a contemporary menswear label rooted in Indian craft. It tells the brand's philosophy, the meaning of its name and its three principles in a dark, editorial layout with embroidery close-ups.">
+<meta name="description" content="About ZARI ATELIER: contemporary menswear rooted in Indian craft.">
+<meta name="theme-color" content="#0b0806">
+<!-- Keeps search engines away while details are placeholders. Delete this line at real launch. -->
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Atelier · ZARI ATELIER">
+<meta property="og:description" content="About ZARI ATELIER: contemporary menswear rooted in Indian craft.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&amp;family=Jost:wght@300;400;500&amp;display=swap">
+<link rel="stylesheet" href="css/site.css">
+
+<script>
+/* Motion flags, set before first paint. A failsafe drops them if the main script never runs. */
+(function () {
+  var h = document.documentElement, reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, s = null;
+  h.classList.add("js");
+  if (!reduce) h.classList.add("motion");
+  try { s = sessionStorage; } catch (e) {}
+  if (!reduce && s) {
+    if (h.dataset.page === "home" && !s.getItem("zari-nav")) h.classList.add("show-loader");
+    else if (s.getItem("zari-nav")) h.classList.add("is-entering");
+  }
+  setTimeout(function () { if (!window.__zari) h.classList.remove("motion", "show-loader", "is-entering"); }, 4000);
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="rules" aria-hidden="true"><span></span><span></span></div>
+
+<header class="header" data-header>
+  <div class="header__left">
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-menu-btn><span></span><span></span></button>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="polo.html">The Polo</a>
+      <a href="atelier.html" aria-current="page">Atelier</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+  <a class="wordmark" href="index.html" aria-label="ZARI ATELIER, home"><b>ZARI</b><small>Atelier</small></a>
+  <div class="header__right"><a class="header__cta" href="polo.html#interest">Register interest</a></div>
+</header>
+
+<div class="menu" id="menu" data-menu aria-hidden="true">
+  <nav aria-label="Menu">
+    <ul class="menu__list">
+      <li><a href="index.html" data-menu-link="0"><small>I</small>Home</a></li>
+      <li><a href="polo.html" data-menu-link="1"><small>II</small>The Polo</a></li>
+      <li><a href="atelier.html" data-menu-link="2" aria-current="page"><small>III</small>Atelier</a></li>
+      <li><a href="contact.html" data-menu-link="3"><small>IV</small>Contact</a></li>
+    </ul>
+  </nav>
+  <figure class="menu__media" aria-hidden="true">
+    <img class="is-cover" src="assets/img/portrait-1400.webp" alt="" width="1400" height="2100" loading="lazy" decoding="async" data-menu-img="0"><img class="is-float" src="assets/img/cut-front-1400.webp" alt="" width="1400" height="2100" loading="lazy" decoding="async" data-menu-img="1"><img class="is-cover" src="assets/img/corridor-1400.webp" alt="" width="1400" height="2100" loading="lazy" decoding="async" data-menu-img="2"><img class="is-cover" src="assets/img/buttons-1400.webp" alt="" width="1400" height="2100" loading="lazy" decoding="async" data-menu-img="3">
+  </figure>
+  <div class="menu__foot">
+    <span class="label">The tradition stitched into the unexpected.</span>
+    <a class="label" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div>
+
+<main id="main">
+  <header class="page-head wrap">
+    <p class="label">The atelier</p>
+    <h1 class="h-caps h-caps--xl" data-split>An Indian idea,<br>reimagined.</h1>
+    <p class="lede" data-reveal>ZARI ATELIER exists where modern menswear meets Indian craftsmanship. We reinterpret traditional craft through contemporary silhouettes, considered fabrics and details designed to be discovered.</p>
+  </header>
+
+  <section class="band split">
+    <div class="split__grid wrap">
+      <figure class="split__media" data-reveal="mask"><img src="assets/img/corridor-1400.webp" srcset="assets/img/corridor-700.webp 700w, assets/img/corridor-1400.webp 1400w" sizes="(max-width: 899px) 100vw, 50vw" width="1400" height="2100" alt="A man in the black polo walking away down a carved sandstone corridor, the back embroidery visible" loading="lazy" decoding="async" data-parallax="6"></figure>
+      <div class="split__copy">
+        <p class="label label--gold" data-reveal>The name</p>
+        <h2 class="h-caps" data-split>A thread,<br>not a costume.</h2>
+        <p class="body" data-reveal>Zari is the fine metallic thread that has run through Indian textiles for centuries: the gold at the edge of a sari, the glint in a border.</p>
+        <p class="body" data-reveal>We took the name as a principle. Something precious, stitched into something ordinary. The polo stays a polo. The thread changes how you see it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wide">
+    <figure class="wide__media wrap" data-reveal="mask"><img src="assets/img/stilllife-2000.webp" srcset="assets/img/stilllife-1000.webp 1000w, assets/img/stilllife-2000.webp 2000w" sizes="100vw" width="2000" height="1125" alt="The black polo folded on dark linen beside a spool of gold thread, a needle and a brass thimble" loading="lazy" decoding="async" data-parallax="5"></figure>
+  </section>
+
+  <section class="band manifesto-band">
+    <div class="wrap manifesto">
+      <p class="label" data-reveal>Philosophy</p>
+      <h2 class="h-caps h-caps--xl" data-split>What is familiar<br>can still become<br><em>unexpected.</em></h2>
+    </div>
+  </section>
+
+  <section class="band split split--rev">
+    <div class="split__grid wrap">
+      <figure class="split__media" data-reveal="mask"><img src="assets/img/portrait-1400.webp" srcset="assets/img/portrait-700.webp 700w, assets/img/portrait-1400.webp 1400w" sizes="(max-width: 899px) 100vw, 50vw" width="1400" height="2100" alt="A man wearing the black polo against a dark brown studio backdrop" loading="lazy" decoding="async" data-parallax="6"></figure>
+      <div class="split__copy">
+        <p class="label label--gold" data-reveal>How we work</p>
+        <h2 class="h-caps" data-split>Change only<br>what matters.</h2>
+        <p class="body" data-reveal>We start from silhouettes men already wear and trust. Then we decide, carefully, where craft belongs: a sleeve, a yoke, a button, the edge of a collar.</p>
+        <p class="body" data-reveal>Each motif is placed to be found rather than announced. The piece should look quiet across a room and reward a closer look.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band principles">
+    <div class="wrap">
+      <div class="principles__head">
+        <h2 class="h-caps" data-split>Three rules<br>we keep.</h2>
+        <div data-reveal><a class="link" href="polo.html">See the first piece <svg class="arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4" fill="none" stroke="currentColor"/></svg></a></div>
+      </div>
+      <ul class="principles__list" data-reveal="stagger">
+        <li><span class="st-ch__no">I</span><h3 class="h-caps h-caps--xs">Familiar forms</h3><p>Silhouettes men already trust, changed only where it counts.</p></li>
+        <li><span class="st-ch__no">II</span><h3 class="h-caps h-caps--xs">Indian craft</h3><p>Motifs drawn from Indian embroidery traditions, placed with a modern eye.</p></li>
+        <li><span class="st-ch__no">III</span><h3 class="h-caps h-caps--xs">Considered details</h3><p>Tipping, buttons, placement. The small things carry the identity.</p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="stay-close">
+  <div class="footer__bg" aria-hidden="true"><img src="assets/img/atmosphere-700.webp" alt="" width="700" height="1050" loading="lazy" decoding="async"></div>
+  <div class="footer__top wrap">
+    <div class="news" data-form-wrap>
+      <h2 class="h-caps" data-split>Stay close.</h2>
+      <p>New pieces, first.</p>
+      <form data-form="newsletter" data-ok="Thank you. You're on the list.">
+        <label class="sr-only" for="news-email">Email address</label>
+        <div class="field-row">
+          <input id="news-email" name="email" type="email" placeholder="Your email" autocomplete="email" required>
+          <button type="submit" aria-label="Subscribe"><svg class="arrow" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h17M13 1l4 4-4 4" fill="none" stroke="currentColor"/></svg></button>
+        </div>
+        <p class="form-msg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="footer__mark" data-reveal>
+      <a class="wordmark wordmark--lg" href="index.html" aria-label="ZARI ATELIER, home"><b>ZARI</b><small>Atelier</small></a>
+      <nav class="footer__nav label" aria-label="Footer"><a href="polo.html">The Polo</a><span aria-hidden="true">|</span><a href="atelier.html">Atelier</a><span aria-hidden="true">|</span><a href="contact.html">Contact</a><span aria-hidden="true">|</span><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></nav>
+    </div>
+  </div>
+  <div class="footer__base wrap">
+    <span class="label">© 2026 ZARI ATELIER. All rights reserved.</span>
+    <span class="label preview-note">Preview build · product details are placeholders</span>
+  </div>
+</footer>
+
+<div class="rail" aria-hidden="true"><span class="rail__num">01</span><div class="rail__track"><div class="rail__fill"></div></div><span class="rail__total">01</span></div>
+<div class="curtain" aria-hidden="true"><canvas class="curtain__art"></canvas><span class="curtain__thread"></span><span class="wordmark"><b>ZARI</b><small>Atelier</small></span></div>
+
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/SplitText.min.js" defer></script>
+<script src="js/site.js" defer></script>
+<script type="module" src="js/form-restore.js"></script>
+</body>
+</html>
